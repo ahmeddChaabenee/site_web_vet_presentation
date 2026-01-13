@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet Vétérinaire - Présentation Complète</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #F5F7F8;
+            color: #2c3e50;
+            line-height: 1.8;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #5FA777 0%, #3A7CA5 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #5FA777;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 50px;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #5FA777;
+            font-size: 2.2em;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section h3 {
+            color: #3A7CA5;
+            font-size: 1.6em;
+            margin: 35px 0 20px 0;
+        }
+
+        .icon {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #5FA777, #4CAF50);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5em;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .card {
+            background: #F5F7F8;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(95,167,119,0.2);
+        }
+
+        .card h4 {
+            color: #5FA777;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+            margin: 40px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, #5FA777, #3A7CA5);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+            padding: 20px 25px;
+            background: #F5F7F8;
+            border-radius: 12px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -43px;
+            top: 25px;
+            width: 18px;
+            height: 18px;
+            background: #5FA777;
+            border: 4px solid white;
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px #F5F7F8;
+        }
+
+        .benefit-box {
+            background: linear-gradient(135deg, #e8f5e9, #e1f5fe);
+            padding: 25px 30px;
+            border-radius: 12px;
+            border-left: 5px solid #5FA777;
+            margin: 25px 0;
+        }
+
+        .benefit-box h4 {
+            color: #5FA777;
+            font-size: 1.2em;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            margin: 20px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 12px 0;
+            line-height: 1.8;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(95,167,119,0.15);
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: 700;
+            color: #5FA777;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .stat-label {
+            color: #3A7CA5;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        .flow-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .flow-step {
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+            padding: 25px 20px;
+            background: #F5F7F8;
+            border-radius: 12px;
+            position: relative;
+        }
+
+        .flow-step::after {
+            content: '→';
+            position: absolute;
+            right: -25px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2em;
+            color: #5FA777;
+        }
+
+        .flow-step:last-child::after {
+            display: none;
+        }
+
+        .arrow {
+            font-size: 2em;
+            color: #5FA777;
+        }
+
+        .checkmark {
+            color: #4CAF50;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            
+            .section {
+                padding: 30px 20px;
+            }
+            
+            .flow-step::after {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Animaux D'abord</h1>
+        <p>Une solution moderne pour un service d'excellence</p>
+        <a href="https://ahmeddchaabenee.github.io/projet_vet_demo/" class="cta-button">Découvrir le projet</a>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2><span class="icon">🎯</span> Objectif du site web</h2>
+            <p style="font-size: 1.15em; margin-bottom: 25px;">
+                L'objectif principal du site web est de <strong>faciliter la prise de rendez-vous</strong>, 
+                de <strong>renforcer la confiance des clients</strong> et de <strong>professionnaliser 
+                l'image du cabinet vétérinaire</strong>.
+            </p>
+            
+            <div class="benefit-box">
+                <h4>🤖 Un assistant digital 24h/24</h4>
+                <p>Ce site agit comme un véritable assistant qui :</p>
+                <ul>
+                    <li><span class="checkmark">✓</span> Informe les clients</li>
+                    <li><span class="checkmark">✓</span> Rassure avant la visite</li>
+                    <li><span class="checkmark">✓</span> Permet de réserver rapidement, sans appel téléphonique</li>
+                </ul>
+            </div>
+
+            <p style="background: #e8f5e9; padding: 20px; border-radius: 10px; margin-top: 25px;">
+                <strong>Le site est conçu pour être simple, moderne, rapide et accessible depuis téléphone, 
+                tablette et ordinateur.</strong>
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🚀</span> Parcours utilisateur</h2>
+            <p style="font-size: 1.1em; margin-bottom: 30px;">
+                Le site est pensé autour d'un parcours fluide et logique :
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Étape 1</strong>
+                    <p>Le client arrive sur une landing page professionnelle</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Étape 2</strong>
+                    <p>Il découvre le cabinet, les services et les avantages</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Étape 3</strong>
+                    <p>Il clique sur « Prendre un rendez-vous »</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Étape 4</strong>
+                    <p>Il choisit un service, une date et une heure</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Étape 5</strong>
+                    <p>Il confirme le rendez-vous en quelques secondes</p>
+                </div>
+            </div>
+
+            <div class="benefit-box">
+                <h4>🎉 Aucun compte nécessaire</h4>
+                <p>Cela réduit les frictions et augmente le taux de réservation</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🏗️</span> Structure du site</h2>
+            
+            <h3>📍 Page d'accueil (Landing Page)</h3>
+            <p>La landing page est la vitrine digitale du cabinet, conçue pour inspirer 
+            <strong>professionnalisme, confiance et modernité</strong>.</p>
+
+            <div class="cards-grid" style="margin-top: 30px;">
+                <div class="card">
+                    <h4>🎨 Hero Section</h4>
+                    <p>Message clair et rassurant avec image professionnelle et bouton d'action visible</p>
+                </div>
+                <div class="card">
+                    <h4>🏥 Présentation</h4>
+                    <p>Mission, valeurs et engagement envers le bien-être animal</p>
+                </div>
+                <div class="card">
+                    <h4>💉 Services</h4>
+                    <p>Consultation, vaccination, soins généraux sous forme de cartes modernes</p>
+                </div>
+                <div class="card">
+                    <h4>⭐ Avantages</h4>
+                    <p>Personnel qualifié, soins personnalisés, équipements modernes</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Chiffres clés</h4>
+                    <p>Animaux soignés, rendez-vous réalisés, satisfaction clients</p>
+                </div>
+                <div class="card">
+                    <h4>💬 Témoignages</h4>
+                    <p>Avis clients qui renforcent la confiance</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📅</span> Système de prise de rendez-vous</h2>
+
+            <h3>Processus de réservation en 4 étapes</h3>
+            
+            <div class="flow-diagram">
+                <div class="flow-step">
+                    <div style="font-size: 2em; color: #5FA777;">1️⃣</div>
+                    <strong>Choix du service</strong>
+                    <p style="font-size: 0.9em; margin-top: 10px;">Type, durée, prix</p>
+                </div>
+                <div class="flow-step">
+                    <div style="font-size: 2em; color: #5FA777;">2️⃣</div>
+                    <strong>Date & Heure</strong>
+                    <p style="font-size: 0.9em; margin-top: 10px;">Créneaux disponibles</p>
+                </div>
+                <div class="flow-step">
+                    <div style="font-size: 2em; color: #5FA777;">3️⃣</div>
+                    <strong>Informations</strong>
+                    <p style="font-size: 0.9em; margin-top: 10px;">Nom, téléphone, animal</p>
+                </div>
+                <div class="flow-step">
+                    <div style="font-size: 2em; color: #5FA777;">4️⃣</div>
+                    <strong>Confirmation</strong>
+                    <p style="font-size: 0.9em; margin-top: 10px;">Rendez-vous validé</p>
+                </div>
+            </div>
+
+            <div class="benefit-box" style="margin-top: 40px;">
+                <h4>✨ Simplicité maximale</h4>
+                <p>Aucun compte, aucun mot de passe. Le système empêche toute erreur ou double réservation.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🔄</span> Synchronisation Google Calendar</h2>
+            
+            <div style="background: #F5F7F8; padding: 35px; border-radius: 15px; margin: 25px 0;">
+                <h3 style="color: #3A7CA5; margin-top: 0;">Architecture du système</h3>
+                
+                <div class="flow-diagram" style="margin-top: 25px;">
+                    <div class="flow-step">
+                        <strong>Client réserve</strong>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Via le site web</p>
+                    </div>
+                    <div class="flow-step">
+                        <strong>Synchronisation</strong>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Temps réel</p>
+                    </div>
+                    <div class="flow-step">
+                        <strong>Google Calendar</strong>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Agenda cabinet</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Avantages de la synchronisation</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h4>📋 Vision claire</h4>
+                    <p>Agenda centralisé et organisé</p>
+                </div>
+                <div class="card">
+                    <h4>🔔 Notifications</h4>
+                    <p>Alertes automatiques</p>
+                </div>
+                <div class="card">
+                    <h4>🛡️ Aucun conflit</h4>
+                    <p>Pas de double réservation</p>
+                </div>
+            </div>
+
+            <div class="benefit-box" style="margin-top: 30px;">
+                <h4>📝 Informations complètes</h4>
+                <p>Chaque rendez-vous contient :</p>
+                <ul>
+                    <li>Les informations du client</li>
+                    <li>Le service choisi</li>
+                    <li>La durée</li>
+                    <li>Un lien privé pour modification ou annulation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">⚙️</span> Gestion des rendez-vous</h2>
+
+            <div class="cards-grid">
+                <div class="card" style="background: linear-gradient(135deg, #e8f5e9, #f1f8e9);">
+                    <h4>👤 Côté client</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><span class="checkmark">✓</span> Lien unique reçu</li>
+                        <li><span class="checkmark">✓</span> Annulation simple</li>
+                        <li><span class="checkmark">✓</span> Modification facile</li>
+                        <li><span class="checkmark">✓</span> Sans compte</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="background: linear-gradient(135deg, #e1f5fe, #e0f2f1);">
+                    <h4>🏥 Côté cabinet</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><span class="checkmark">✓</span> Lien dans Calendar</li>
+                        <li><span class="checkmark">✓</span> Modification directe</li>
+                        <li><span class="checkmark">✓</span> Annulation simple</li>
+                        <li><span class="checkmark">✓</span> Pas de dashboard complexe</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2em; color: #5FA777; margin-top: 30px; font-weight: 600;">
+                ➡️ Gain de temps et simplicité maximale
+            </p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🎁</span> Avantages</h2>
+
+            <h3>Pour le cabinet vétérinaire</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h4>📞 Moins d'appels</h4>
+                    <p>Réduction des appels téléphoniques</p>
+                </div>
+                <div class="card">
+                    <h4>📊 Organisation</h4>
+                    <p>Clarté des rendez-vous</p>
+                </div>
+                <div class="card">
+                    <h4>✨ Image moderne</h4>
+                    <p>Professionnalisme renforcé</p>
+                </div>
+                <div class="card">
+                    <h4>😊 Expérience</h4>
+                    <p>Clients satisfaits</p>
+                </div>
+                <div class="card">
+                    <h4>⚡ Simplicité</h4>
+                    <p>Sans formation lourde</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 50px;">Pour les clients</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h4>⏱️ Rapidité</h4>
+                    <p>Réservation en quelques clics</p>
+                </div>
+                <div class="card">
+                    <h4>💎 Transparence</h4>
+                    <p>Prix et durées affichés</p>
+                </div>
+                <div class="card">
+                    <h4>🌙 Disponible 24/7</h4>
+                    <p>Accessible à tout moment</p>
+                </div>
+                <div class="card">
+                    <h4>📱 Mobile-friendly</h4>
+                    <p>Utilisable sur téléphone</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🚀</span> Évolutivité du site</h2>
+            <p style="font-size: 1.1em; margin-bottom: 30px;">
+                Le site est conçu pour évoluer avec vos besoins :
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Phase future 1</strong>
+                    <p>Ajout de paiement en ligne</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Phase future 2</strong>
+                    <p>Espace client personnalisé</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Phase future 3</strong>
+                    <p>Rappels automatiques (SMS / Email)</p>
+                </div>
+                <div class="timeline-item">
+                    <strong style="color: #5FA777;">Phase future 4</strong>
+                    <p>Tableau de bord admin si nécessaire</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #5FA777, #3A7CA5); color: white;">
+            <h2 style="color: white;"><span class="icon" style="background: white; color: #5FA777;">🎯</span> Conclusion</h2>
+            <p style="font-size: 1.2em; line-height: 2; margin: 25px 0;">
+                Ce site web n'est pas seulement une présence en ligne, mais un <strong>véritable outil 
+                de gestion et de communication</strong> pour le cabinet vétérinaire.
+            </p>
+
+            <div style="background: rgba(255,255,255,0.15); padding: 30px; border-radius: 15px; margin: 30px 0;">
+                <h3 style="color: white; margin-top: 0;">Il améliore :</h3>
+                <ul style="font-size: 1.1em;">
+                    <li>L'expérience client</li>
+                    <li>L'organisation interne</li>
+                    <li>L'image professionnelle du cabinet</li>
+                </ul>
+            </div>
+
+            <p style="text-align: center; font-size: 1.4em; margin-top: 35px; font-weight: 600;">
+                ➡️ Une solution moderne, simple et efficace, pensée pour le quotidien réel du cabinet
+            </p>
+        </div>
+    </div>
+</body>
+</html>
